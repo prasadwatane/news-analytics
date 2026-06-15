@@ -1,0 +1,12 @@
+version: 2
+
+sources:
+  - name: newsanalytics
+    database: news-analytics-499411
+    schema: news_analytics
+    tables:
+      - name: FactNews
+      - name: DimArticle
+      - name: DimArticleTitle
+      - name: DimArticleDescription
+      - name: DimArticleContent
